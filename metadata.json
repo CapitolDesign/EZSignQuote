@@ -1,0 +1,6 @@
+{
+  "name": "EZSign Studio - 3D Estimator & Formal Quoting Dashboard",
+  "description": "Unified 3D dimensional sign modeler, fabrication estimator, and client quotation dashboard with QuickBooks export and client recall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
